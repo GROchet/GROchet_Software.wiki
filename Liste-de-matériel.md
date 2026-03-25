@@ -9,5 +9,3 @@ Mettre quantité plexi et planches bois
 | | 2|
 | | 3|
 
-## Plexiglass
-?????
