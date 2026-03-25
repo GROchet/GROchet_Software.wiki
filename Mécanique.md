@@ -2,7 +2,7 @@ L'assemblage complet est disponible sur le Onshape du projet:
 
 
 ## Assemblage de la structure de métal
-La base du GROchet est constituée des profilés en U en aluminium, reliés par des profilés à 90°. Les vis utilisées sont des 6/32" de longueur **???**. Il est important au Onshape pour le positionnement des vis puisque celui-ci impacte grandement la solidité de la structure, et que l'espace est limité à certains endroits de celle-ci
+La base du GROchet est constituée des profilés en U en aluminium, reliés par des profilés à 90°. Les vis utilisées sont des 6/32" de longueur **???**. Il est important de se fier au Onshape pour le positionnement des vis puisque celui-ci impacte grandement la solidité de la structure, et que l'espace est limité à certains endroits de celle-ci
 
 METTRE IMAGE
  
@@ -15,7 +15,9 @@ L'extérieur de la structure extérieure est fait de planches de bois 3/16" déc
 
 Pour bien découper les pièces, il faut exporter chacune des planches de la structure principale en tant que DXF, puis adapter le DXF aux paramètres de la découpeuse laser utilisée. 
 
-## Découpe du diffuseur
+La peinture des pièces peut être faite après leur découpe si désiré. Il est recommandé de la faire avant l'assemblage puisque certains côtés seront difficilement accessibles après.
+
+## Découpe du diffuseur et du plexiglass
 
 ## Assemblage de la coque extérieure
 La structure extérieure doit être assemblée dans un ordre précis afin de pouvoir mettre toutes les vis. Il est recommandé d'être au moins deux personnes à assembler puisque certaines vis sont plus difficiles à placer. Puisque plusieurs pièces peuvent sembler symétriques, il est préférable de vérifier que les joints s'emboîtent bien avant de visser pour s'assurer que toutes les pièces sont du bon côté. Lorsqu'il est mentionné de coller une pièce, il faut utiliser de la colle à bois pour que les joints restent emboîtés.
