@@ -1,4 +1,4 @@
-L'assemblage complet est disponible sur le Onshape du projet:
+L'assemblage complet est disponible sur le Onshape du projet:   [Onshape](https://cad.onshape.com/documents/48efe4482db78c451e3ebd4f/w/11a3e395f8c4250e780cd897/e/d138a82f60974ec4aa652d37?renderMode=0&uiState=69c43811f78995f07fb88f92)
 
 
 ## Assemblage de la structure de métal
