@@ -1,7 +1,13 @@
 ## Matériel nécessaire
+Mettre quantité plexi et planches bois
 
 ## Pièces à imprimer
-Paramètres de l'impression 3D
+**Paramètres de l'impression 3D à écrire!!!**
+|Nom de la pièce |Quantité |
+| -------- | ------- |
+| | 1|
+| | 2|
+| | 3|
 
-## Pièces à découper
-Les pièces suivantes sont faite de bois d'épaisseur 3/16". Il est fortement recommandé d'utiliser la découpe
+## Plexiglass
+?????
