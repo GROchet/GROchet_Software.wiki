@@ -16,7 +16,9 @@
 | Matrice de DELs| 2|
 | Arduino| 1|
 ## Pièces à imprimer
-**Paramètres de l'impression 3D à écrire!!!**
+**Paramètres de l'impression 3D à écrire!!!**à
+**Modifier support moteur?**
+**Manque poulies et pince**
 |Nom de la pièce |Quantité |
 | -------- | ------- |
 |Connecteur dessus dessous | 2|
@@ -29,3 +31,6 @@
 |Charriot X haut| 1|
 |Charriot X bas| 1|
 |Support limit switch| 1|
+|Support moteur| 2|
+|Rail Y| 2|
+|Support chaîne porte-cable| 1|
