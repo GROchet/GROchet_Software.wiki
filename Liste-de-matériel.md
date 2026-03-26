@@ -19,7 +19,13 @@
 **Paramètres de l'impression 3D à écrire!!!**
 |Nom de la pièce |Quantité |
 | -------- | ------- |
-| | 1|
-| | 2|
-| | 3|
-
+|Connecteur dessus dessous | 2|
+|Spacer côté | 10|
+|Spacer avant | 3|
+|Spacer arrière| 5|
+|Spacer connect avant| 2|
+|Penture 1| 2|
+|Penture 2| 2|
+|Charriot X haut| 1|
+|Charriot X bas| 1|
+|Support limit switch| 1|
