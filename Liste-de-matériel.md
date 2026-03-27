@@ -8,9 +8,7 @@
 | Canal en U en aluminium 24" #585466 (31t)| 4| https://www.servocity.com/24-0-aluminum-channel/|
 | Canal en U en aluminium 15" #585458 (19t)| 2| https://www.servocity.com/15-00-aluminum-channel/|
 | Canal en U en aluminium 18" #585462 (23t)| 2| https://www.servocity.com/18-00-aluminum-channel/|
-| Canal en U en aluminium 18" #585462 (23t)| 2| https://www.servocity.com/18-00-aluminum-channel/|
-
-|Ensemble de rail de guidage linéaire 400 mm OD8 mm| 1|https://www.amazon.ca/-/fr/Ensemble-lin%C3%A9aire-SBRRAIL-mouvement-automatis%C3%A9es/dp/B0BJV8SFMR/|
+| Ensemble de rail de guidage linéaire 400 mm OD8 mm| 1| https://www.amazon.ca/-/fr/Ensemble-lin%C3%A9aire-SBRRAIL-mouvement-automatis%C3%A9es/dp/B0BJV8SFMR/|
 
 ### Composantes électroniques
 |Pièce |Quantité |
@@ -37,5 +35,6 @@
 |Support moteur| 2|
 |Rail Y| 2|
 |Support chaîne porte-cable| 1|
+|Insert pour vis M3| Min 20|
 
 Il est possible de fusionner les plaques de bois de la structure extérieure si la découpeuse laser (ou autre méthode de coupe) permet d'utiliser des planches de bois de plus grande dimension. 
