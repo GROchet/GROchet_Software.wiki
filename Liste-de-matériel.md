@@ -38,5 +38,9 @@
 |Insert pour vis M3| Min 20|
 
 Il est possible de fusionner les plaques de bois de la structure extérieure si la découpeuse laser (ou autre méthode de coupe) permet d'utiliser des planches de bois de plus grande dimension. 
+
+La liste de matériel est présentée dans le excel ci-dessous. Les pièces achetées sont mentionnés précédemment.
+
+Mettre la version finale de la liste de matériel - avec la pince
 [BOM of ASMBLY - Machine toutou.csv.xlsx](https://github.com/user-attachments/files/26318343/BOM.of.ASMBLY.-.Machine.toutou.csv.xlsx)
 
