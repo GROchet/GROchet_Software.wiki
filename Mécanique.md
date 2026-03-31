@@ -2,9 +2,9 @@ L'assemblage complet est disponible sur le Onshape du projet:   [Onshape](https:
 
 
 ## Assemblage de la structure de métal
-La base du GROchet est constituée des profilés en U en aluminium, reliés par des profilés à 90°. Les vis utilisées sont des 6/32" de longueur **???**. Il est important de se fier au Onshape pour le positionnement des vis puisque celui-ci impacte grandement la solidité de la structure, et que l'espace est limité à certains endroits de celle-ci
+La base du GROchet est constituée des profilés en U en aluminium, reliés par des profilés à 90°. Les vis utilisées sont des 6/32" de longueur 3/8". Il est important de se fier au Onshape pour le positionnement des vis puisque celui-ci impacte grandement la solidité de la structure, et que l'espace est limité à certains endroits de celle-ci. Il faut aussi faire attention au sens des vis, car la structure ne permet pas de tout mettre les têtes de vis à l'extérieur et les boulons à l'intérieur des profilés.
 
-METTRE IMAGE
+<img width="574" height="513" alt="image" src="https://github.com/user-attachments/assets/296343c8-0aad-48f4-8d3f-fc0d94644669" />
  
 ## Assemblage du core XY
 ### Étapes préliminaires:
@@ -12,6 +12,16 @@ METTRE IMAGE
 -Mettre les roulements à billes à l'intérieur des poulies (2 roulements par poulies) 
 
 ## Assemblage de la pince
+Par soucis d'allégier les étapes, toutes les vis à ajouter nécéssite d'ajouter les écrous aussi (sauf ceux qui ont des inserts). 
+1.Mettre des inserts M3 dans les trous prévus à cet effet sur le boitier boitier du dynamixel, sur l'attache de la vis sans fin.
+2.Faire un plat sur la vis filetée.
+3.Fixer le dynamixel au boitier à l'aide de 4 vis M2.5 x 0.45 x 5 mm.
+4.Assembler le boitier avec les vis M3.
+5.Fixer l'attache ronde en laiton du dynamixel sur celui-ci. Attacher la vis sans fin au dynamixel avec une vis M3 comme une vis de serrage (set screw) passant par la pièce attache en PLA, puis à l'aide de 2 M1.6 x 0.35 x 12 mm se fixer à l'attache en laiton.
+6.Mettre le guide linéaire dans le boitier du bas *Attention à l'orientation pour pouvoir fixer les crochets*, fermer le boitier à l'aide de vis M3 x 0.5 x 12 mm.
+7.Fixer les fixations de pivot, et les crochets.
+8.Fixer les crochets sur le guide linéaire avec des vis M2.
+ 
 
 ## Découpe des planches de bois
 L'extérieur de la structure extérieure est fait de planches de bois 3/16" découpées par découpe laser. La découpe laser est fortement conseillée puisqu'elle permet plus de précision et est adaptée au design des planches.
@@ -20,7 +30,12 @@ Pour bien découper les pièces, il faut exporter chacune des planches de la str
 
 La peinture des pièces peut être faite après leur découpe si désiré. Il est recommandé de la faire avant l'assemblage puisque certains côtés seront difficilement accessibles après.
 
-## Découpe du diffuseur et du plexiglass
+## Diffuseur et du plexiglass
+Pour les plexiglass, il faut une plaque de 420 mm x 370 mm et deux plaques de 380 mm x 420 mm. Voir le CAO pour l'emplacement des trous.
+
+Pour diffuser la lumière des DEL, un diffuseur de télévision a été utilisé.
+
+*Notez bien qu'il est possible de remplacer le plexiglass par un autre matériau transparent ou encore ne pas mettre de plexiglass. Le diffuseur peut-être remplacés par une feuille ou aucun diffuseur. Ce sont des choix esthétiques.*
 
 ## Assemblage de la coque extérieure
 La structure extérieure doit être assemblée dans un ordre précis afin de pouvoir mettre toutes les vis. Il est recommandé d'être au moins deux personnes à assembler puisque certaines vis sont plus difficiles à placer. Puisque plusieurs pièces peuvent sembler symétriques, il est préférable de vérifier que les joints s'emboîtent bien avant de visser pour s'assurer que toutes les pièces sont du bon côté. Lorsqu'il est mentionné de coller une pièce, il faut utiliser de la colle à bois pour que les joints restent emboîtés.
@@ -28,7 +43,7 @@ La structure extérieure doit être assemblée dans un ordre précis afin de pou
 ### Étapes préliminaires:
 - Coller les morceaux de diffuseur et les DELs sur la panneau avant haut;
 - Visser les plexiglass sur les deux planches de bois associées;
-- Fixer les boutons et visser le panneau de DELs sur le panneaux des boutons. 
+- Fixer les boutons, visser les matrices de DELs et coller le diffuseur sur le panneaux des boutons. 
 
 ### Assemblage:
 - Connecter les deux planches du dessous à l'aide du connecteur imprimé en 3D;
