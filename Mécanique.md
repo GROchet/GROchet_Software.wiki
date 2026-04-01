@@ -1,6 +1,3 @@
-Mettre DXFs, spécifier le 45 deg pour la chute
-
-
 L'assemblage complet est disponible sur le Onshape du projet:   [Onshape](https://cad.onshape.com/documents/48efe4482db78c451e3ebd4f/w/11a3e395f8c4250e780cd897/e/d138a82f60974ec4aa652d37?renderMode=0&uiState=69c43811f78995f07fb88f92)
 
 
@@ -29,11 +26,13 @@ Par soucis d'allégier les étapes, toutes les vis à ajouter nécéssite d'ajou
 ## Découpe des planches de bois
 L'extérieur de la structure extérieure est fait de planches de bois 3/16" découpées par découpe laser. La découpe laser est fortement conseillée puisqu'elle permet plus de précision et est adaptée au design des planches.
 
-Pour bien découper les pièces, il faut exporter chacune des planches de la structure principale en tant que DXF, puis adapter le DXF aux paramètres de la découpeuse laser utilisée. 
+Pour bien découper les pièces, il faut exporter chacune des planches de la structure principale en tant que DXF, puis adapter le DXF aux paramètres de la découpeuse laser utilisée. Les DXF sont aussi disponibles dans la section mécanique du repo.
+
+À noter, la chute a un angle de 45 degrés qui n'est pas considéré par la découpe laser. Il faut alors soit sabler le coin pour qu'il rentre bien dans la chute après avoir utilisé la découpe laser, ou découper manuellement à la scie l'angle désiré.
 
 La peinture des pièces peut être faite après leur découpe si désiré. Il est recommandé de la faire avant l'assemblage puisque certains côtés seront difficilement accessibles après.
 
-## Diffuseur et du plexiglass
+## Diffuseur et plexiglass
 Pour les plexiglass, il faut une plaque de 420 mm x 370 mm et deux plaques de 380 mm x 420 mm. Voir le CAO pour l'emplacement des trous.
 
 Pour diffuser la lumière des DEL, un diffuseur de télévision a été utilisé.
