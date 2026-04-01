@@ -17,8 +17,8 @@
 | Matrice de DELs| 2|
 | Arduino| 1|
 ## Pièces à imprimer
-**Paramètres de l'impression 3D à écrire!!!**à
-**Modifier support moteur?**
+Les pièces suivantes doivent être imprimées en PLA.
+**Paramètres de l'impression 3D à écrire!!!**
 **Manque poulies et pince**
 |Nom de la pièce |Quantité |
 | -------- | ------- |
