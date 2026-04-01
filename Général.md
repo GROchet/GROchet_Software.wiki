@@ -3,9 +3,7 @@ Bienvenue sur le wiki du GROchet!
 ## Objectif du projet
 Le but du GROchet est de créer une machine à pince de laquelle il est possible de changer le niveau de difficulté pour enlever de la frustration et s'adapter aux différents joueurs. Également, puisqu'il est open source, le GROchet permet un accès récréatif à une machine à pince, puisque celles commerciales sont souvent à but lucratif et ne permettent donc pas de jouer à maintes reprises.
 
-**photo d'équipe**
-**mettre démo**
-
+**photo du GROchet**
 
 ## Plan du wiki
 Le wiki est divisé en trois sections: mécanique, électrique et logiciel.
