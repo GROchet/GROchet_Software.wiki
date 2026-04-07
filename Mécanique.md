@@ -13,7 +13,7 @@ La base du GROchet est constituée des profilés en U en aluminium, reliés par 
 
 ## Assemblage de la pince
 Par soucis d'allégier les étapes, toutes les vis à ajouter nécéssite d'ajouter les écrous aussi (sauf ceux qui ont des inserts). 
-1.Mettre des inserts M3 dans les trous prévus à cet effet sur le boitier boitier du dynamixel, sur l'attache de la vis sans fin.
+1. Mettre des inserts M3 dans les trous prévus à cet effet sur le boitier boitier du dynamixel, sur l'attache de la vis sans fin.
 2.Faire un plat sur la vis filetée.
 3.Fixer le dynamixel au boitier à l'aide de 4 vis M2.5 x 0.45 x 5 mm.
 4.Assembler le boitier avec les vis M3.
@@ -50,7 +50,7 @@ La structure extérieure doit être assemblée dans un ordre précis afin de pou
 ### Assemblage:
 - Connecter les deux planches du dessous à l'aide du connecteur imprimé en 3D;
 - Placer la structure de métal sur les planches du dessous (s'assurer d'avoir la bonne orientation);
--Mettre en place et coller tous les panneaux de la chute;
+- Mettre en place et coller tous les panneaux de la chute;
 - Placer puis visser le panneau avant en utilisant les espaceurs avants pour le connecter à la structure principale (colle optionnelle);
 - Placer puis visser un des côtés en utilisant les espaceurs de côtés (colle optionnelle);
 - Placer puis visser le panneau arrière en utilisant les espaceurs arrière (colle optionnelle);
