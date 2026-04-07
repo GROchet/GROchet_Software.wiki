@@ -14,13 +14,13 @@ La base du GROchet est constituée des profilés en U en aluminium, reliés par 
 ## Assemblage de la pince
 Par soucis d'allégier les étapes, toutes les vis à ajouter nécéssite d'ajouter les écrous aussi (sauf ceux qui ont des inserts). 
 1. Mettre des inserts M3 dans les trous prévus à cet effet sur le boitier boitier du dynamixel, sur l'attache de la vis sans fin.
-2.Faire un plat sur la vis filetée.
-3.Fixer le dynamixel au boitier à l'aide de 4 vis M2.5 x 0.45 x 5 mm.
-4.Assembler le boitier avec les vis M3.
-5.Fixer l'attache ronde en laiton du dynamixel sur celui-ci. Attacher la vis sans fin au dynamixel avec une vis M3 comme une vis de serrage (set screw) passant par la pièce attache en PLA, puis à l'aide de 2 M1.6 x 0.35 x 12 mm se fixer à l'attache en laiton.
-6.Mettre le guide linéaire dans le boitier du bas *Attention à l'orientation pour pouvoir fixer les crochets*, fermer le boitier à l'aide de vis M3 x 0.5 x 12 mm.
-7.Fixer les fixations de pivot, et les crochets.
-8.Fixer les crochets sur le guide linéaire avec des vis M2.
+2. Faire un plat sur la vis filetée.
+3. Fixer le dynamixel au boitier à l'aide de 4 vis M2.5 x 0.45 x 5 mm.
+4. Assembler le boitier avec les vis M3.
+5. Fixer l'attache ronde en laiton du dynamixel sur celui-ci. Attacher la vis sans fin au dynamixel avec une vis M3 comme une vis de serrage (set screw) passant par la pièce attache en PLA, puis à l'aide de 2 M1.6 x 0.35 x 12 mm se fixer à l'attache en laiton.
+6. Mettre le guide linéaire dans le boitier du bas *Attention à l'orientation pour pouvoir fixer les crochets*, fermer le boitier à l'aide de vis M3 x 0.5 x 12 mm.
+7. Fixer les fixations de pivot, et les crochets.
+8. Fixer les crochets sur le guide linéaire avec des vis M2.
  
 
 ## Découpe des planches de bois
