@@ -56,8 +56,8 @@ La structure extérieure doit être assemblée dans un ordre précis afin de pou
 - Placer puis visser le panneau arrière en utilisant les espaceurs arrière (colle optionnelle);
 - Placer puis visser l'autre panneau de côté en utilisant les espaceurs de côté (colle optionnelle). Il se peut qu'il soit ardu de visser le bas du panneau et qu'il soit nécessaire mettre la machine sur le côté pour plus facilement accéder aux trous et aux espaceurs;
 - Connecter les deux planches du dessus à l'aide du connecteur imprimé en 3D, puis les placer sur le dessus (ne pas coller les planches pour garder un accès facile à toutes les composantes électriques et mécaniques).
--Si elles n'a pas été collée, coller le panneau du dessous au reste de la structure.
--Ajouter puis coller les panneaux constituant la boîte électrique.
+- Si elle n'a pas été collée, coller le panneau du dessous au reste de la structure.
+- Ajouter, puis coller les panneaux constituant la boîte électrique.
 
 
 
