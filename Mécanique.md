@@ -41,6 +41,7 @@ Pour diffuser la lumière des DEL, un diffuseur de télévision a été utilisé
 
 ## Assemblage de la coque extérieure
 La structure extérieure doit être assemblée dans un ordre précis afin de pouvoir mettre toutes les vis. Il est recommandé d'être au moins deux personnes à assembler puisque certaines vis sont plus difficiles à placer. Puisque plusieurs pièces peuvent sembler symétriques, il est préférable de vérifier que les joints s'emboîtent bien avant de visser pour s'assurer que toutes les pièces sont du bon côté. Lorsqu'il est mentionné de coller une pièce, il faut utiliser de la colle à bois pour que les joints restent emboîtés.
+<img width="417" height="388" alt="image" src="https://github.com/user-attachments/assets/29589f70-cb12-479b-a3b9-43b83e6bf54f" />
 
 ### Étapes préliminaires:
 - Coller les morceaux de diffuseur et les DELs sur la panneau avant haut;
