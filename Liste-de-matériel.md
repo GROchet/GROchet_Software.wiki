@@ -11,9 +11,17 @@
 | Connecteur plat à 90°| 11|https://www.servocity.com/90-flat-pattern-bracket-a/|
 | Entretoise ronde filetée en aluminium 1/4" OD (Fillet 6-32) - Longueur 1.32"| 14|https://www.servocity.com/1-32-length-1-4-od-round-aluminum-standoff-6-32-thread/|
 | Coupleur d'arbre avec vis de serrage de 0.250" à 0.250" 625104| 2|https://www.servocity.com/639016-assortment-pack/|
-| Ensemble de rail de guidage linéaire 400 mm OD8 mm (avec 4 vis de serrage et 4 supports d'arbre)| 1| https://www.amazon.ca/-/fr/Ensemble-lin%C3%A9aire-SBRRAIL-mouvement-automatis%C3%A9es/dp/B0BJV8SFMR/|
+| Ensemble de rail de guidage linéaire 400 mm OD8 mm (avec au moins 4 vis de serrage, 2 roulements à billes et 4 supports d'arbre)| 1| https://www.amazon.ca/-/fr/Ensemble-lin%C3%A9aire-SBRRAIL-mouvement-automatis%C3%A9es/dp/B0BJV8SFMR/|
+| Extrusion 15 mm - 420mm - Terminaison 90° REV-41-1432| 2|https://www.revrobotics.com/15mm-extrusions/ |
 | Arbre de 8 mm de diamètre| 2||
 | Roulement à billes à bride 1/4" x 1/2" 535198| 2| https://www.servocity.com/1-4-id-x-1-2-od-flanged-ball-bearing-2-pack/|
+|Hex socket head cap screw M2x0.40 x 10 Stainless Steel |4||
+|Hex thin nut grade A & B M2 Stainless Steel  |4||
+|Socket head cap screw #6-32 x 0.375 Stainless Steel |35||
+|Hardened steel structural washer #6 Stainless Steel  |12||
+|Hex socket head cap screw M3x0.50 x 12 Stainless Steel   |25||
+|Hex thin nut grade A & B M3 Stainless Steel   |44||
+|Hex socket head cap screw M3x0.50 x 16 Stainless Steel   |24||
 
 ### Composantes électroniques
 Les schémas des composantes faites sur mesure sont disponibles dans le dossier électronique du repo.
@@ -47,10 +55,16 @@ Les pièces suivantes doivent être imprimées en PLA.
 |Penture 2| 2|
 |Charriot X haut| 1|
 |Charriot X bas| 1|
-|Support limit switch| 1|
+|Support interrupteur 1 |1|
+|Support interrupteur 2| 1|
 |Support moteur| 4|
 |Rail Y| 2|
 |Support chaîne porte-cable| 1|
+|Poulie passive| 6|
+|Poulie passive gauche| 1|
+|Poulie passive droite| 1|
+|Poulie axe Z| 1|
+|Roue guidage| 4|
 |Insert pour vis M3| Min 20|
 
 Il est possible de fusionner les plaques de bois de la structure extérieure si la découpeuse laser (ou autre méthode de coupe) permet d'utiliser des planches de bois de plus grande dimension. 
