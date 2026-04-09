@@ -11,11 +11,18 @@
 | Ensemble de rail de guidage linéaire 400 mm OD8 mm| 1| https://www.amazon.ca/-/fr/Ensemble-lin%C3%A9aire-SBRRAIL-mouvement-automatis%C3%A9es/dp/B0BJV8SFMR/|
 
 ### Composantes électroniques
-|Pièce |Quantité |
-| -------- | ------- |
-| Boutons d'arcade (préciser)| 5|
-| Matrice de DELs| 2|
-| Arduino| 1|
+Les schémas des composantes faites sur mesure sont disponibles dans le dossier électronique du repo.
+METTRE TOUS LES SCHÉMAS DES COMPOSANTES CUSTOM DANS LE GIT.
+
+MANQUES TOUTES LES COMPOSANTES DU PCB (RÉSISTANCES, CONDENSATEURS, ETC.)
+|Pièce |Quantité |Lien ou remarque |
+| -------- | ------- | ------- |
+| Boutons d'arcade (préciser)| 5||
+| Matrice de DELs| 2| Sur mesure|
+| Bandes de DELs| 7| Sur mesure|
+| Arduino Mega| 1||
+| PCB| 1|Sur mesure, voir documentation|
+| Fil| ||
 ## Pièces à imprimer
 Les pièces suivantes doivent être imprimées en PLA.
 **Paramètres de l'impression 3D à écrire!!!**
