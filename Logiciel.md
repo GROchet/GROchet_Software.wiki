@@ -35,12 +35,34 @@ Une fois l'interface lancée, vous pouvez naviguer, grâce aux boutons de navigu
 Cette page permet de déclencher les actions principales de la machine à toutous.
 
 #### Fonctionnalités
-- **STOP** : arrêt d’urgence du système
-- **RÉINITIALISER** : remise à zéro du système
-- **INIT** : retour à la position initiale
+- **STOP** : Arrêt d’urgence du système
+- **RÉINITIALISER** : **VALIDER ICI EXACTEMENT**
+- **INIT** : Ramène le système à sa position HOME 
 
-### Informations affichées
+#### Informations affichées
 - État actuel de la machine
 - Port de communication utilisé
-- Niveau de difficulté actif
+- Niveau de difficulté actif du jeu
+
+### Page de personnalisation
+Cette page permet de modifier les différents paramètres de jeu.
+
+### Paramètres ajustables 
+Le jeu comporte trois niveaux de difficultés :
+- ** Facile **
+- ** Moyen **
+- ** Expert **
+
+Pour chaque niveau de difficulté, 3 paramètres peuvent être modifiés : 
+- **Temps** de jeu
+- **Force** de la pince
+- **Vitesse** de déplacement du système XY
+
+Vous pouvez ajuster la valeur de chacun des paramètres sur l'interface pour un niveau de difficulté donné. Les valeurs sont automatiquement enregistrées et communiquées au code principal. 
+
+## Éclairage 
+Il est possible de choisir la couleur de l'éclairage intérieur de la machine parmi huit options. 
+
+## Sécurité
+Un bouton **STOP**, qui déclenche l'arrêt d'urgence, est présent sur cette page. 
 
