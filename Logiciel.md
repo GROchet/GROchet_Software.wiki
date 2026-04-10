@@ -47,11 +47,11 @@ Cette page permet de déclencher les actions principales de la machine à toutou
 ### Page de personnalisation
 Cette page permet de modifier les différents paramètres de jeu.
 
-### Paramètres ajustables 
+#### Paramètres ajustables 
 Le jeu comporte trois niveaux de difficultés :
-- ** Facile **
-- ** Moyen **
-- ** Expert **
+- Facile
+- Moyen
+- Expert
 
 Pour chaque niveau de difficulté, 3 paramètres peuvent être modifiés : 
 - **Temps** de jeu
@@ -60,9 +60,26 @@ Pour chaque niveau de difficulté, 3 paramètres peuvent être modifiés :
 
 Vous pouvez ajuster la valeur de chacun des paramètres sur l'interface pour un niveau de difficulté donné. Les valeurs sont automatiquement enregistrées et communiquées au code principal. 
 
-## Éclairage 
+#### Éclairage 
 Il est possible de choisir la couleur de l'éclairage intérieur de la machine parmi huit options. 
 
-## Sécurité
+#### Sécurité
 Un bouton **STOP**, qui déclenche l'arrêt d'urgence, est présent sur cette page. 
+
+### Page débogage
+Cette page permet de connaître une variété d'information techniques sur le système et en permet le contrôle avancé.
+
+#### Informations affichées 
+- État actuel de la machine
+- État des boutons de jeu
+- Positions actuelles de la pince, du système XY et de l'axe Z
+- Les positions d'initialisation du système (position de la pince ouverte et fermée, valeurs maximales en x et y, valeurs maximales de l'axe Z en haut et en bas)
+
+#### Fonctionnalités
+- Activation du **mode manuel** pour la pince, le système XY et l'axe Z
+- **Changement des positions d'initialisation** pour les trois parties du système
+- **STOP** : Arrêt d’urgence du système
+
+### Communication avec la machine à toutous
+L’interface communique avec le système embarqué via le port série. Les informations reçues mettent automatiquement l'interface à jour.
 
