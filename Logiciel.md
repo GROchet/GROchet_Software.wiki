@@ -21,3 +21,26 @@ Afin de copier les fichiers sur votre ordinateur, copier cette commande dans le 
 
 
 # Utilisation
+Maintenant que le code est installé sur votre ordinateur, suivez les sections suivantes pour être en mesure d'utiliser adéquatement l'interface et la machine à toutous.
+
+## Utilisation du programme principal
+
+## Utilisation de l'interface opérateur
+Une fois l'interface lancée, vous pouvez naviguer, grâce aux boutons de naviguation dans le haut de l'interface, entre les trois pages suivantes:
+- La page d'accueil
+- La page de personnalisation
+- La page de débogage
+
+### Page d'accueil
+Cette page permet de déclencher les actions principales de la machine à toutous.
+
+#### Fonctionnalités
+- **STOP** : arrêt d’urgence du système
+- **RÉINITIALISER** : remise à zéro du système
+- **INIT** : retour à la position initiale
+
+### Informations affichées
+- État actuel de la machine
+- Port de communication utilisé
+- Niveau de difficulté actif
+
