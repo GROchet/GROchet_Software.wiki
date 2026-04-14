@@ -81,7 +81,11 @@ Les pièces suivantes doivent être imprimées en PLA.
 |Poulie passive droite| 1|
 |Poulie axe Z| 1|
 |Roue guidage| 4|
+|||
+|||
+|||
 |Insert pour vis M3| Min 20|
+
 
 Il est possible de fusionner les plaques de bois de la structure extérieure si la découpeuse laser (ou autre méthode de coupe) permet d'utiliser des planches de bois de plus grande dimension. 
 
