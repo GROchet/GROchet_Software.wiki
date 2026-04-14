@@ -1,10 +1,10 @@
 # # Liste de Matériel
 |Qté|Item|Source|
 |----|--------|--------|
-|5|Boutons d'arcade avec DELs| |
-|2|Moteurs Pas-à-pas||
-|2|Interrupteurs de fin de course||
-|11| Sections de 20 DELs indivicuellement addressables ||
-|2| Écrans DELs indivicuellement addressables ||
-|1| Arduino MEGA||
-|1| PCB GROchet||
+|5|Boutons d'arcade avec DELs| [Ebay](https://www.ebay.com/itm/389823903480?_skw=arcade+buttons&itmmeta=01KP6SQAQ2ZYHK95GNB44GBB3J&hash=item5ac350b6f8:g:EsYAAeSwZJxpyx3i&itmprp=enc%3AAQALAAAA8LB2JXbe%2Bh2pdWBqbR2c2DvzTiy6R9UI4sHW709maGmgD7%2FfHmoUN1Hx2HTChNmt7Xe9Xx5TviB2U%2BkL69lwLushxtLTRT6%2F8AZM1An0Uu9QY56Pb9Ihq3mc2Lntl6B%2FkUrfQsFHA%2Fst7OKv97e4adpKiK659JgIbkCQu2FBPU7T%2FJD4VjeaUMPzr9y8vAJUprmx%2FpzKf%2FfFANzu9d%2FC%2FopkwYyrZfGUy9BuAQdy8zyJIC3HKII%2B3hp6LsvXjdGeEbiKzPZSVVNzlyeedyvpRHbxsMZ1Qpcl6d2vKK4DaUYOtHMmCqtGn32xHDwXVtW3cg%3D%3D%7Ctkp%3ABFBM5qvd2bFn) |
+|2|Moteurs Pas-à-pas| [Moteurs provenant d'une imprimante à papier](https://www.casa.co.nz/motors/stepper/KH42JM2B-036-JapanServo-Data_2p.pdf) |
+|2|Interrupteurs de fin de course| [Omron V-156-1C25](https://www.lcsc.com/product-detail/C397115.html?s_z=n_V-156-1C25) |
+|11| Sections de 20 DELs indivicuellement addressables | [Amazon](https://www.amazon.ca/16-4FT-WS2812B-Individual-Addressable-5050SMD/dp/B0CFTP3S41?content-id=amzn1.sym.4ac64ff3-cb15-462c-b0b0-88dc4952ed04%3Aamzn1.sym.4ac64ff3-cb15-462c-b0b0-88dc4952ed04&crid=1BSXV31ONX80R&cv_ct_cx=argb%2Bled%2Bstrip&keywords=argb%2Bled%2Bstrip&pd_rd_i=B0CFTP3S41&pd_rd_r=4d9b8c9b-99cb-46b6-b38b-9d5942e5e03e&pd_rd_w=FO1cS&pd_rd_wg=UvIIA&pf_rd_p=4ac64ff3-cb15-462c-b0b0-88dc4952ed04&pf_rd_r=ZZ9RE1BXNC9E1X4TN28D&qid=1776198078&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=argb%2B%2Caps%2C266&sr=1-4-acb80629-ce74-4cc5-9423-11e8801573fb-spons&aref=a82W7BcnSx&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM&th=1) |
+|2| Écrans DELs indivicuellement addressables | [LED_Fabric](https://github.com/RacoonDOEggs/LED_Fabric) |
+|1| Arduino MEGA| [Arduino Store](https://store-usa.arduino.cc/products/arduino-mega-2560-rev3) |
+|1| PCB GROchet|[Repo GROchet_PCB](https://github.com/GROchet/GROchet_PCB)|
