@@ -15,13 +15,29 @@
 | Extrusion 15 mm - 420mm - Terminaison 90° REV-41-1432| 2|https://www.revrobotics.com/15mm-extrusions/ |
 | Arbre de 8 mm de diamètre| 2||
 | Roulement à billes à bride 1/4" x 1/2" 535198| 2| https://www.servocity.com/1-4-id-x-1-2-od-flanged-ball-bearing-2-pack/|
-|Hex socket head cap screw M2x0.40 x 10 Stainless Steel |4||
-|Hex thin nut grade A & B M2 Stainless Steel  |4||
-|Socket head cap screw #6-32 x 0.375 Stainless Steel |35||
 |Hardened steel structural washer #6 Stainless Steel  |12||
+|Hardened steel structural washer 1/4 Stainless Steel   |8||
+|Conical spring lock washer M4 Stainless Steel    |2||
+|Socket head cap screw #4-40 x 0.375 Stainless Steel    |2||
+|Socket head cap screw #6-32 x 0.375 Stainless Steel |35||
+|Socket button head cap screw #6-32 x 1.25 Stainless Steel  |72||
+|Hex socket head cap screw M2x0.40 x 6 Stainless Steel |1||
+|Hex socket head cap screw M2x0.40 x 10 Stainless Steel |4||
+|Hex socket head cap screw M2x0.40 x 12 Stainless Steel  |3||
+|Hex socket head cap screw M2.5x0.45 x 5 Stainless Steel  |4||
+|Hex socket head cap screw M2.5x0.45 x 12 Stainless Steel  |4||
+|Hex socket head cap screw M3x0.50 x 5 Stainless Steel  |4||
+|Hex socket head cap screw M3x0.50 x 10 Steel    |3||
+|Hex socket head cap screw M3x0.50 x 10 Stainless Steel |5||
 |Hex socket head cap screw M3x0.50 x 12 Stainless Steel   |25||
-|Hex thin nut grade A & B M3 Stainless Steel   |44||
 |Hex socket head cap screw M3x0.50 x 16 Stainless Steel   |24||
+|Hex socket head cap screw M4x0.70 x 10 Stainless Steel  |2||
+|Hex socket head cap screw M4x0.70 x 14 Stainless Steel |8||
+|Hex thin nut grade A & B M2 Stainless Steel  |4||
+|Hex thin nut grade A & B M3 Stainless Steel   |44||
+|Hex nut grade A & B M3x0.5 Nylon   |9||
+|Hex nut grade A & B M2.5x0.45 Nylon   3|||
+|Hex nut #6-32 Stainless Steel  |74||
 
 ### Composantes électroniques
 Les schémas des composantes faites sur mesure sont disponibles dans le dossier électronique du repo.
