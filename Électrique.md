@@ -10,4 +10,5 @@
 |1| Arduino MEGA| [Arduino Store](https://store-usa.arduino.cc/products/arduino-mega-2560-rev3) |
 |1| PCB GROchet|[Repo GROchet_PCB](https://github.com/GROchet/GROchet_PCB)|
 |1| Sonar | [HC-SR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) |
+|| Fils 22 AWG ||
 
