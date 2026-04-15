@@ -13,4 +13,4 @@
 || Fils 22 AWG ||
 
 # # Plans Élecriques
-[Plan de branchements](Documentation/Electrique/GROchet_Wiring_Diagram.pdf)
+[Plan de branchements](https://github.com/GROchet/GROchet_Software/blob/428005520580954c840254a7b80063c5820991ab/Documentation/Electrique/GROchet_Wiring_Diagram.pdf)
