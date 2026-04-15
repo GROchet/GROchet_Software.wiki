@@ -28,5 +28,5 @@
 - Le dessous des broches de J7 crée un court-circuit sur le métal du connecteur USB du Arduino MEGA lorsque le PCB est assemblé sur celui-ci.
 
 ## Matériel
-- [BOM Intéractif](https://htmlpreview.github.io/?https://github.com/GROchet/GROchet_PCB/blob/34b3226413ce8f075bcdded659b912e84b4a39c3/bom/ibom.html)
+- [BOM Intéractif](https://rawcdn.githack.com/GROchet/GROchet_PCB/34b3226413ce8f075bcdded659b912e84b4a39c3/bom/ibom.html)
 - Fichiers de production
