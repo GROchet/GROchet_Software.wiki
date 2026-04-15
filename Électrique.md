@@ -1,4 +1,4 @@
-# # Liste de Matériel
+# Liste de Matériel
 |Qté|Item|Source|
 |----|--------|--------|
 |5|Boutons d'arcade avec DELs| [Ebay](https://www.ebay.com/itm/389823903480?_skw=arcade+buttons&itmmeta=01KP6SQAQ2ZYHK95GNB44GBB3J&hash=item5ac350b6f8:g:EsYAAeSwZJxpyx3i&itmprp=enc%3AAQALAAAA8LB2JXbe%2Bh2pdWBqbR2c2DvzTiy6R9UI4sHW709maGmgD7%2FfHmoUN1Hx2HTChNmt7Xe9Xx5TviB2U%2BkL69lwLushxtLTRT6%2F8AZM1An0Uu9QY56Pb9Ihq3mc2Lntl6B%2FkUrfQsFHA%2Fst7OKv97e4adpKiK659JgIbkCQu2FBPU7T%2FJD4VjeaUMPzr9y8vAJUprmx%2FpzKf%2FfFANzu9d%2FC%2FopkwYyrZfGUy9BuAQdy8zyJIC3HKII%2B3hp6LsvXjdGeEbiKzPZSVVNzlyeedyvpRHbxsMZ1Qpcl6d2vKK4DaUYOtHMmCqtGn32xHDwXVtW3cg%3D%3D%7Ctkp%3ABFBM5qvd2bFn) |
@@ -12,5 +12,5 @@
 |1| Sonar | [HC-SR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) |
 || Fils 22 AWG ||
 
-# # Plans Élecriques
+# Plans Élecriques
 [Plan de branchements](https://github.com/GROchet/GROchet_Software/blob/428005520580954c840254a7b80063c5820991ab/Documentation/Electrique/GROchet_Wiring_Diagram.pdf)
