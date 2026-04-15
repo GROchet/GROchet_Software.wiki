@@ -27,5 +27,6 @@
 - Si le PCB n'est pas alimenté par la source 12V et que le port USB du Arduino MEGA est branché, le convertisseur Buck permet le passage de courant. Solution Suggérée: Ajouter un circuit de protection de polarité inverse entre le 5V du convertisseur Buck et l'alimentation 5V du Arduino MEGA.
 - Le dessous des broches de J7 crée un court-circuit sur le métal du connecteur USB du Arduino MEGA lorsque le PCB est assemblé sur celui-ci.
 
-## BOM
-[BOM Intéractif](https://htmlpreview.github.io/?https://github.com/GROchet/GROchet_PCB/blob/34b3226413ce8f075bcdded659b912e84b4a39c3/bom/ibom.html)
+## Matériel
+- [BOM Intéractif](https://htmlpreview.github.io/?https://github.com/GROchet/GROchet_PCB/blob/34b3226413ce8f075bcdded659b912e84b4a39c3/bom/ibom.html)
+- Fichiers de production
