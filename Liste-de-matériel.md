@@ -1,6 +1,9 @@
 ## Matériel nécessaire
 
-Les prochaines sections présentent le matériel nécessaire pour construire le GROchet. Les composantes mécaniques, à imprimer en 3D, ainsi que plusieurs composantes électroniques se retrouvent dans le BOM généré directement à partir du Onshape de l'équipe. En cas de disparité entre les listes ci-dessous et le Onshape, celui-ci prévaut.
+Les prochaines sections présentent le matériel nécessaire pour construire le GROchet. Les composantes mécaniques, à imprimer en 3D, ainsi que plusieurs composantes électroniques (excepté les fils et les composantes du PCB) se retrouvent dans le BOM généré directement à partir du Onshape de l'équipe. En cas de disparité entre les listes ci-dessous et le Onshape, celui-ci prévaut. Les noms des pièces de quincaillerie ont été traduits sur cette page, mais ont leur nom original en anglais dans le BOM du Onshape
+
+BOM tiré du Onshape:
+[BOM of ASMBLY - Machine toutou.csv.xlsx](https://github.com/user-attachments/files/26318343/BOM.of.ASMBLY.-.Machine.toutou.csv.xlsx)
 ### Composantes mécaniques
 |Pièce |Quantité |Lien ou remarque |
 | -------- | ------- | ------- |
@@ -98,7 +101,4 @@ Les pièces suivantes doivent être imprimées en PLA.
 
 Il est possible de fusionner les plaques de bois de la structure extérieure si la découpeuse laser (ou autre méthode de coupe) permet d'utiliser des planches de bois de plus grande dimension. 
 
-La liste de matériel est tirée du Onshape dans le excel ci-dessous. Les pièces achetées sont mentionnés précédemment.
-
-[BOM of ASMBLY - Machine toutou.csv.xlsx](https://github.com/user-attachments/files/26318343/BOM.of.ASMBLY.-.Machine.toutou.csv.xlsx)
 
