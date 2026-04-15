@@ -1,5 +1,6 @@
 ## Matériel nécessaire
 
+Les prochaines sections présentent le matériel nécessaire pour construire le GROchet. Les composantes mécaniques, à imprimer en 3D, ainsi que plusieurs composantes électroniques se retrouvent dans le BOM généré directement à partir du Onshape de l'équipe. En cas de disparité entre les listes ci-dessous et le Onshape, celui-ci prévaut.
 ### Composantes mécaniques
 |Pièce |Quantité |Lien ou remarque |
 | -------- | ------- | ------- |
@@ -15,30 +16,30 @@
 | Extrusion 15 mm - 420mm - Terminaison 90° REV-41-1432| 2|https://www.revrobotics.com/15mm-extrusions/ |
 | Arbre de 8 mm de diamètre| 2||
 | Roulement à billes à bride 1/4" x 1/2" 535198| 2| https://www.servocity.com/1-4-id-x-1-2-od-flanged-ball-bearing-2-pack/|
-|Hardened steel structural washer #6 Stainless Steel  |12||
-|Hardened steel structural washer 1/4 Stainless Steel   |8||
-|Conical spring lock washer M4 Stainless Steel    |2||
-|Socket head cap screw #4-40 x 0.375 Stainless Steel    |2||
-|Socket head cap screw #6-32 x 0.375 Stainless Steel |35||
-|Socket button head cap screw #6-32 x 1.25 Stainless Steel  |72||
-|Hex socket head cap screw M2x0.40 x 6 Stainless Steel |1||
-|Hex socket head cap screw M2x0.40 x 10 Stainless Steel |4||
-|Hex socket head cap screw M2x0.40 x 12 Stainless Steel  |3||
-|Hex socket head cap screw M2.5x0.45 x 5 Stainless Steel  |4||
-|Hex socket head cap screw M2.5x0.45 x 12 Stainless Steel  |4||
-|Hex socket head cap screw M3x0.50 x 5 Stainless Steel  |4||
-|Hex socket head cap screw M3x0.50 x 10 Steel    |3||
-|Hex socket head cap screw M3x0.50 x 10 Stainless Steel |5||
-|Hex socket head cap screw M3x0.50 x 12 Stainless Steel   |25||
-|Hex socket head cap screw M3x0.50 x 16 Stainless Steel   |24||
-|Hex socket head cap screw M4x0.70 x 10 Stainless Steel  |2||
-|Hex socket head cap screw M4x0.70 x 14 Stainless Steel |8||
-|Hex thin nut grade A & B M2 Stainless Steel  |4||
-|Hex thin nut grade A & B M3 Stainless Steel   |44||
-|Hex nut grade A & B M3x0.5 Nylon   |9||
-|Hex nut grade A & B M2.5x0.45 Nylon   3|||
-|Hex nut #6-32 Stainless Steel  |74||
-|8 mm lead copper nut |1||
+|Rondelle structurale en acier trempé #6 acier inoxydable|12||
+|Rondelle structurale en acier trempé 1/4 acier inoxydable   |8||
+|Rondelle élastique cônique M4 acier inoxydable    |2||
+|Vis à tête cylindrique à six pans creux #4-40 x 0.375 acier inoxydable   |2||
+|Vis à tête cylindrique à six pans creux #6-32 x 0.375 acier inoxydable |35||
+|Vis à tête cylindrique creuse #6-32 x 1.25 acier inoxydable  |72||
+|Vis à tête hexagonale creuse M2x0.40 x 6 acier inoxydable |1||
+|Vis à tête hexagonale creuse M2x0.40 x 10 acier inoxydable |4||
+|Vis à tête hexagonale creuse M2x0.40 x 12 acier inoxydable |3||
+|Vis à tête hexagonale creuse M2.5x0.45 x 5 acier inoxydable  |4||
+|Vis à tête hexagonale creuse M2.5x0.45 x 12 acier inoxydable  |4||
+|Vis à tête hexagonale creuse M3x0.50 x 5 acier inoxydable  |4||
+|Vis à tête hexagonale creuse M3x0.50 x 10 acier|3||
+|Vis à tête hexagonale creuse M3x0.50 x 10 acier inoxydable |5||
+|Vis à tête hexagonale creuse M3x0.50 x 12 acier inoxydable  |25||
+|Vis à tête hexagonale creuse M3x0.50 x 16 acier inoxydable  |24||
+|Vis à tête hexagonale creuse M4x0.70 x 10 acier inoxydable  |2||
+|Vis à tête hexagonale creuse M4x0.70 x 14 acier inoxydable |8||
+|Écrou hexagonal mince grade A & B M2 acier inoxydable |4||
+|Écrou hexagonal mince grade A & B M3 acier inoxydable  |44||
+|Écrou hexagonal grade A & B M3x0.5 Nylon   |9||
+|Écrou hexagonal grade A & B M2.5x0.45 Nylon   3|||
+|Écrou hexagonal #6-32 acier inoxydable |74||
+|Écrou en cuivre, lead de 8 mm |1||
 
 
 ### Composantes électroniques
