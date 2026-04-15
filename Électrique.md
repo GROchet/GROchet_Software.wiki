@@ -12,7 +12,7 @@
 |1| Sonar | [HC-SR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) |
 || Fils 22 AWG ||
 
-# Schéma Bloc (!Pas à jour!)
+# Schéma Bloc
 ![Schema Bloc](https://github.com/GROchet/GROchet_PCB/blob/master/GROchet_Bloc_Diagram.drawio.png)
 # Plans Élecriques
 - [Plan de branchements](https://github.com/GROchet/GROchet_Software/blob/428005520580954c840254a7b80063c5820991ab/Documentation/Electrique/GROchet_Wiring_Diagram.pdf) 
