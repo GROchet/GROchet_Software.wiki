@@ -12,3 +12,5 @@
 |1| Sonar | [HC-SR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) |
 || Fils 22 AWG ||
 
+# # Plans Élecriques
+[Plan de branchements](Documentation/Electrique/GROchet_Wiring_Diagram.pdf)
