@@ -6,6 +6,18 @@ Ce dépôt contient deux composantes principales :
 
 ## Installation du programme principal
 
+- Cloner le dépôt
+Afin de copier les fichiers sur votre ordinateur, copier cette commande dans le terminal (VScode ou invite de commande)
+```
+git clone --recurse-submodules git@github.com:GROchet/GROchet_Software.git
+cd GROchet_Software
+git submodule update --init --remote
+```
+
+- Ouvrir le projet ```GROchet_firmware``` dans VsCode avec l'extension [PlatformIO](https://platformio.org/).
+- Brancher le câble USB au Arduino MEGA.
+- Compiler et télécharger le code grâce à la flèche vers la droite au bas de l'écran.
+
 ## Installation de l'interface opérateur 
 Cette section explique chaque étape pour installer facilement l'interface opérateur de la machine à toutous. 
 
