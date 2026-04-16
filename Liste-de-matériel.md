@@ -61,7 +61,7 @@ Les schémas des composantes faites sur mesure sont disponibles dans le dossier 
 |1| PCB GROchet|[Repo GROchet_PCB](https://github.com/GROchet/GROchet_PCB)|
 |1| Sonar | [HC-SR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) |
 || Fils 22 AWG ||
-| Connecteurs| |JST EHR|
+| |Connecteurs |JST EHR|
 
 ### Composantes mécaniques
 |Pièce |Quantité |Lien ou remarque |
