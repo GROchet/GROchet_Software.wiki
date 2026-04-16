@@ -7,6 +7,6 @@ Le but du GROchet est de créer une machine à pince de laquelle il est possible
 
 ## Plan du wiki
 - [Liste de Matériel]
-- [Mécanique]
-- [Électrique]
 - [Logiciel]
+- [Mécanique](Mécanique)
+- [Électrique]
