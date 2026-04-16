@@ -18,9 +18,11 @@ Cette section explique chaque étape pour installer facilement l'interface opér
 
 ### Cloner le dépôt
 Afin de copier les fichiers sur votre ordinateur, copier cette commande dans le terminal (VScode ou invite de commande)
-```git clone --recurse-submodules git@github.com:GROchet/GROchet_Software.git
+```
+git clone --recurse-submodules git@github.com:GROchet/GROchet_Software.git
 cd GROchet_Software
-git submodule update --init --remote```
+git submodule update --init --remote
+```
 
 # Utilisation
 Maintenant que le code est installé sur votre ordinateur, suivez les sections suivantes pour être en mesure d'utiliser adéquatement l'interface et la machine à toutous.
