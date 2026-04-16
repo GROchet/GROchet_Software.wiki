@@ -32,6 +32,9 @@ Il est normal que la console n'affiche rien pendant plusieurs secondes pendant l
 # Utilisation
 Maintenant que le code est installé sur votre ordinateur, suivez les sections suivantes pour être en mesure d'utiliser adéquatement l'interface et la machine à toutous.
 
+## [Documentation du code Arduino](https://grochet.github.io/GROchet_Software/)
+
+
 ## Utilisation du programme principal
 
 ## Utilisation de l'interface opérateur
