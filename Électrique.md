@@ -31,6 +31,6 @@
 
 ## Matériel
 **Il se peut qu'une page de sécurité s'ouvre lorsque vous cliquez sur le lien. Vous pouvez appuyer sur <img src="https://github.com/GROchet/GROchet_Software/blob/6ee73150fb4eb9ba99e7f02cd565c7441d13cdf0/Documentation/Electrique/Images/OpenThePage.png" alt="Open the page" width="60" height="20"> pour continuer.**
-- [BOM Intéractif](https://rawcdn.githack.com/GROchet/GROchet_PCB/34b3226413ce8f075bcdded659b912e84b4a39c3/bom/ibom.html)
+- [BOM Interactif](https://rawcdn.githack.com/GROchet/GROchet_PCB/34b3226413ce8f075bcdded659b912e84b4a39c3/bom/ibom.html)
 - [Fichiers de production (GitHub)](https://github.com/GROchet/GROchet_PCB/blob/34b3226413ce8f075bcdded659b912e84b4a39c3/production/GROchet_PCB.zip)
 - [Fichiers de production (Download)](https://github.com/GROchet/GROchet_PCB/raw/refs/heads/master/production/GROchet_PCB.zip)
