@@ -1,6 +1,6 @@
 ## Matériel nécessaire
 
-Les prochaines sections présentent le matériel nécessaire pour construire le GROchet. Les composantes mécaniques, à imprimer en 3D, ainsi que plusieurs composantes électroniques (excepté les fils et les composantes du PCB) se retrouvent dans le BOM généré directement à partir du Onshape de l'équipe. En cas de disparité entre les listes ci-dessous et le Onshape, celui-ci prévaut. Les noms des pièces de quincaillerie ont été traduits sur cette page, mais ont leur nom original en anglais dans le BOM du Onshape
+Les prochaines sections présentent le matériel nécessaire pour construire le GROchet (traduit en français). Les composantes mécaniques, à imprimer en 3D, ainsi que plusieurs composantes électroniques (excepté les fils et les composantes du PCB) se retrouvent dans le BOM généré directement à partir du Onshape de l'équipe. En cas de disparité entre les listes ci-dessous et le Onshape, le Onshape prévaut. Les noms des pièces de quincaillerie ont été traduits sur cette page, mais ont leur nom original en anglais dans le BOM du Onshape
 
 BOM tiré du Onshape:
 [BOM of ASMBLY - Machine toutou.csv.xlsx](https://github.com/user-attachments/files/26318343/BOM.of.ASMBLY.-.Machine.toutou.csv.xlsx)
@@ -46,10 +46,7 @@ BOM tiré du Onshape:
 
 
 ### Composantes électroniques
-Les schémas des composantes faites sur mesure sont disponibles dans le dossier électronique du repo.
-METTRE TOUS LES SCHÉMAS DES COMPOSANTES CUSTOM DANS LE GIT.
-
-MANQUES TOUTES LES COMPOSANTES DU PCB (RÉSISTANCES, CONDENSATEURS, ETC.)
+Les schémas des composantes faites sur mesure sont disponibles dans le dossier électronique du dépôt.
 |Pièce |Quantité |Lien ou remarque |
 | -------- | ------- | ------- |
 | Moteur pas à pas Nema 17 BF42HS40-1704-13A| 2||
@@ -59,7 +56,7 @@ MANQUES TOUTES LES COMPOSANTES DU PCB (RÉSISTANCES, CONDENSATEURS, ETC.)
 | Matrice de DELs| 2| Sur mesure|
 | Bandes de DELs| 7| Sur mesure|
 | Arduino Mega| 1||
-| PCB| 1|Sur mesure, voir documentation|
+| PCB monté| 1|Sur mesure, voir documentation|
 | Fils| ||
 | Connecteurs| ||
 ## Pièces à imprimer
@@ -95,7 +92,7 @@ Les pièces suivantes doivent être imprimées en PLA.
 |Boitier gauche|1|
 |Dessus boitier|1|
 |Boitier bas gauche|1|
-|Boitier bas droit||
+|Boitier bas droit|1|
 |Insert pour vis M3| Min 20|
 
 
