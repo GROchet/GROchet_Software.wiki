@@ -61,15 +61,6 @@ Les schémas des composantes faites sur mesure sont disponibles dans le dossier 
 |1| PCB GROchet|[Repo GROchet_PCB](https://github.com/GROchet/GROchet_PCB)|
 |1| Sonar | [HC-SR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) |
 || Fils 22 AWG ||
-| Moteur pas à pas Nema 17 BF42HS40-1704-13A| 2||
-| Moteur pas à pas PM Bipolaire 24V PM42S-048-HHC8| 2|https://www.digikey.ca/en/products/detail/nmb-technologies-corporation/PM42S-048-HHC8/2417066?gclsrc=aw.ds&gad_source=1&gad_campaignid=23158240004&gbraid=0AAAAADrbLlhED_tdNsta8ch2SrMnusl10&gclid=CjwKCAjwnN3OBhA8EiwAfpTYemRx5TWB7rcTznjNiLE63JoOvtOFrrR6m2JlLTs7GqyezTh6qQY2thoCGiYQAvD_BwE|
-| Interrupteur de fin de course Omron Electronics V-15G2-1C5-K| 2| https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/V-15G2-1C5-K/1829053|
-| Boutons d'arcade avec interrupteur (préciser)| 5||
-| Matrice de DELs| 2| Sur mesure|
-| Bandes de DELs| 7| Sur mesure|
-| Arduino Mega| 1||
-| PCB monté| 1|Sur mesure, voir documentation|
-| Fils| ||
 | Connecteurs| ||
 
 ### Composantes mécaniques
