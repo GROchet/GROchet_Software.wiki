@@ -25,7 +25,7 @@ git submodule update --init --remote
 ```
 
 ### Démarrer l'application
-Naviguez dans ```GROchet_Software\GROchet_interface_operateur\interface_operateur``` puis démarrez ```setup_venv.bat``` en double cliquant dessus.\\
+Naviguez dans ```GROchet_Software\GROchet_interface_operateur\interface_operateur``` puis démarrez ```setup_venv.bat``` en double cliquant dessus. \\
 Il est normal que la console n'affiche rien pendant plusieurs secondes pendant la première installation. Soyez patient.
 
 # Utilisation
