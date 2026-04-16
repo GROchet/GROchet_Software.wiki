@@ -36,7 +36,7 @@ Cette page permet de déclencher les actions principales de la machine à toutou
 
 #### Fonctionnalités
 - **STOP** : Arrêt d’urgence du système
-- **RÉINITIALISER** : **VALIDER ICI EXACTEMENT**
+- **RÉINITIALISER** : Ramène le système à l'état INITIALISER
 - **INIT** : Ramène le système à sa position HOME 
 
 #### Informations affichées
@@ -81,5 +81,5 @@ Cette page permet de connaître une variété d'information techniques sur le sy
 - **STOP** : Arrêt d’urgence du système
 
 ### Communication avec la machine à toutous
-L’interface communique avec le système embarqué via le port série. Les informations reçues mettent automatiquement l'interface à jour.
+L’interface communique avec le système embarqué via le port série. Les informations reçues mettent automatiquement l'interface à jour. Il est à noter que l'interface ne peut envoyer de l'information au système principal lorsque celui-ci est dans l'état ACCUEIL ou CHOIX DE DIFFICULTÉ.
 
