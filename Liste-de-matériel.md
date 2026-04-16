@@ -46,7 +46,7 @@ BOM tiré du Onshape:
 
 
 ### Composantes électroniques
-Les schémas des composantes faites sur mesure sont disponibles dans le dossier électronique du dépôt.
+Les schémas des composantes faites sur mesure sont disponibles dans le dossier électronique du dépôt. Voir également ce dossier pour la source de toutes les composantes.
 |Pièce |Quantité |Lien ou remarque |
 | -------- | ------- | ------- |
 | Moteur pas à pas Nema 17 BF42HS40-1704-13A| 2||
