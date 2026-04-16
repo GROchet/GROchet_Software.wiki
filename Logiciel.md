@@ -11,8 +11,8 @@ Cette section explique chaque étape pour installer facilement l'interface opér
 
 ### Prérequis
 - Windows 10 ou Windows 11 recommandé
-- (Python 3.11 ou une version plus récente)[https://www.python.org/downloads/]
-- (Git)[https://git-scm.com/]
+- [Python 3.11 ou une version plus récente](https://www.python.org/downloads/)
+- [Git](https://git-scm.com/)
 - Un appareil compatible série (ex. Arduino) afin de pouvoir communiquer en temps réel avec la machine à toutous.
 - Le fichier image `logo.png` dans le même dossier que le fichier de code
 
