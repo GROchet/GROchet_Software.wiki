@@ -8,7 +8,7 @@ BOM tiré du Onshape:
 |Pièce |Quantité |Lien ou remarque |
 | -------- | ------- | ------- |
 | Planches de bois 18x32, 3/16"| 14||
-| Plexiglass (dimensions???)| 1||
+| Plexiglass (0,5 m^2 ou plus, voir CAO)| 1||
 | Canal en U en aluminium 24" #585466 (31t)| 4| https://www.servocity.com/24-0-aluminum-channel/|
 | Canal en U en aluminium 15" #585458 (19t)| 2| https://www.servocity.com/15-00-aluminum-channel/|
 | Canal en U en aluminium 18" #585462 (23t)| 2| https://www.servocity.com/18-00-aluminum-channel/|
