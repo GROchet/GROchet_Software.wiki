@@ -33,6 +33,8 @@ Une fois l'interface lancée, vous pouvez naviguer, grâce aux boutons de navigu
 
 ### Page d'accueil
 Cette page permet de déclencher les actions principales de la machine à toutous.
+<img width="753" height="388" alt="image" src="https://github.com/user-attachments/assets/52d79c0e-6491-494c-9481-4f34502c370b" />
+
 
 #### Fonctionnalités
 - **STOP** : Arrêt d’urgence du système
@@ -46,6 +48,8 @@ Cette page permet de déclencher les actions principales de la machine à toutou
 
 ### Page de personnalisation
 Cette page permet de modifier les différents paramètres de jeu.
+<img width="746" height="382" alt="image" src="https://github.com/user-attachments/assets/0e1c9c59-e985-4e7a-85a2-07e6ed34a8a7" />
+
 
 #### Paramètres ajustables 
 Le jeu comporte trois niveaux de difficultés :
@@ -68,6 +72,7 @@ Un bouton **STOP**, qui déclenche l'arrêt d'urgence, est présent sur cette pa
 
 ### Page débogage
 Cette page permet de connaître une variété d'information techniques sur le système et en permet le contrôle avancé.
+<img width="808" height="412" alt="image" src="https://github.com/user-attachments/assets/c30fee14-a223-4e42-beb2-4d0e8c66c8ca" />
 
 #### Informations affichées 
 - État actuel de la machine
