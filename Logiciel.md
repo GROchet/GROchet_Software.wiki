@@ -33,7 +33,7 @@ Il est normal que la console n'affiche rien pendant plusieurs secondes pendant l
 Maintenant que le code est installé sur votre ordinateur, suivez les sections suivantes pour être en mesure d'utiliser adéquatement l'interface et la machine à toutous.
 
 ## [Documentation du code Arduino](https://grochet.github.io/GROchet_Software/)
-La documentation du code principal (classes, fonctions, etc.) générée automatiquement est disponible sur le lien du titre de cette section. 
+La documentation du code principal (classes, fonctions, etc.) générée automatiquement dans doxygen (à l'aide de Claude) est disponible sur le lien du titre de cette section. 
 
 
 ## Utilisation du programme principal
