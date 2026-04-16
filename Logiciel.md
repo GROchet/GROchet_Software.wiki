@@ -24,6 +24,9 @@ cd GROchet_Software
 git submodule update --init --remote
 ```
 
+### Démarrer l'application
+Naviguez dans ```GROchet_Software\GROchet_interface_operateur\interface_operateur``` puis démarrez ```setup_venv.bat``` en double cliquant dessus.
+
 # Utilisation
 Maintenant que le code est installé sur votre ordinateur, suivez les sections suivantes pour être en mesure d'utiliser adéquatement l'interface et la machine à toutous.
 
