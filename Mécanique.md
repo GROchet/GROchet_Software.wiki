@@ -11,6 +11,8 @@ La base du GROchet est constituée des profilés en U en aluminium, reliés par 
 -Insérer les inserts pour vis M3 dans le plastique du rail X dans les trous pour fixer la courroie. **INSERER IMAGE ???**
 -Mettre les roulements à billes à l'intérieur des poulies (2 roulements par poulies) 
 
+<img width="1228" height="725" alt="Capture d’écran 2026-04-16 202735" src="https://github.com/user-attachments/assets/e90d80eb-7d3d-459c-be6e-9970a71a3bad" />
+
 1. Ensemble le chariot en x comme montré dans le cad.
 2. Insérer les extrusion dans le chariot en y.
 3. Fixer l'extimité de l'extrusion qui n'est pas mobile avec une vis m3 (bien serrer la vise).
