@@ -3,7 +3,7 @@
 Les prochaines sections présentent le matériel nécessaire pour construire le GROchet (traduit en français). Les composantes mécaniques, à imprimer en 3D, ainsi que plusieurs composantes électroniques (excepté les fils et les composantes du PCB) se retrouvent dans le BOM généré directement à partir du Onshape de l'équipe. En cas de disparité entre les listes ci-dessous et le Onshape, le Onshape prévaut. Les noms des pièces de quincaillerie ont été traduits sur cette page, mais ont leur nom original en anglais dans le BOM du Onshape
 
 BOM tiré du Onshape:
-[BOM of ASMBLY - Machine toutou.csv.xlsx](https://github.com/user-attachments/files/26318343/BOM.of.ASMBLY.-.Machine.toutou.csv.xlsx)
+[BOM - GROCHET - Machine toutou.csv](https://github.com/user-attachments/files/26809517/BOM.-.GROCHET.-.Machine.toutou.csv)
 
 
 
