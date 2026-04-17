@@ -8,7 +8,7 @@ La base du GROchet est constituée des profilés en U en aluminium, reliés par 
  
 ## Assemblage du core XY
 ### Étapes préliminaires:
--Insérer les inserts pour vis M3 dans le plastique du rail X dans les trous pour fixer la courroie. **INSERER IMAGE ???**
+-Insérer les inserts pour vis M3 dans le plastique du rail X dans les trous pour fixer la courroie.
 -Mettre les roulements à billes à l'intérieur des poulies (2 roulements par poulies) 
 
 <img width="1228" height="725" alt="Capture d’écran 2026-04-16 202735" src="https://github.com/user-attachments/assets/e90d80eb-7d3d-459c-be6e-9970a71a3bad" />
