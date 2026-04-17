@@ -6,30 +6,30 @@ La base du GROchet est constituée des profilés en U en aluminium, reliés par 
 
 <img width="574" height="513" alt="image" src="https://github.com/user-attachments/assets/296343c8-0aad-48f4-8d3f-fc0d94644669" />
  
-## Assemblage du core XY
+## Assemblage du CoreXY
 ### Étapes préliminaires:
 -Insérer les inserts pour vis M3 dans le plastique du rail X dans les trous pour fixer la courroie.
 -Mettre les roulements à billes à l'intérieur des poulies (2 roulements par poulies) 
 
-<img width="1228" height="725" alt="Capture d’écran 2026-04-16 202735" src="https://github.com/user-attachments/assets/e90d80eb-7d3d-459c-be6e-9970a71a3bad" />
+<img width="614" height="363" alt="Capture d’écran 2026-04-16 202735" src="https://github.com/user-attachments/assets/e90d80eb-7d3d-459c-be6e-9970a71a3bad" />
 
-1. Ensemble le chariot en x comme montré dans le cad.
+1. Assembler le chariot en x comme montré dans le cad.
 2. Insérer les extrusion dans le chariot en y.
-3. Fixer l'extimité de l'extrusion qui n'est pas mobile avec une vis m3 (bien serrer la vise).
-4. Faire glisser le chariot x sur les extrusion jusqu'à qu'il touche le chariot en y.
-(une deuxième personne est nécessaire pour cette partie de montage)
+3. Fixer l'extrémité de l'extrusion qui n'est pas mobile avec une vis m3 (bien serrer la vis).
+4. Faire glisser le chariot x sur les extrusions jusqu'à ce qu'il touche le chariot en y.
+(une deuxième personne est nécessaire pour cette partie du montage)
 5. Tirer pour que la seconde extrusion vienne s'accoter sur le chariot en x.
-6. Fixer l'extimité de l'extrusion avec une vis m3 (bien serrer la vise).
-7. Ajouter 2 boulon m3, un dans la fentes du bas et un dans la fente extérieur, faire pour chaque extrusion.
-8. Faire glisser les boulon jusqu'à qu'il s'aligne dans les trous ovales du chariot en y.
-9. Viser dans les boulon des vise m3 (dans les trous ovales), utiliser un petit tournevis pour maintenir en place le boulon.
+6. Fixer l'extrémité de l'extrusion avec une vis m3 (bien serrer la vis).
+7. Ajouter 2 boulons M3, un dans la fente du bas et un dans la fente extérieure. Faire pour chaque extrusion.
+8. Faire glisser les boulons jusqu'à qu'ils s'alignent dans les trous ovales du chariot en y.
+9. Visser dans les boulon des vis M3 (dans les trous ovales), utiliser un petit tournevis pour maintenir en place le boulon.
 10. Ajouter le deuxième chariot en y à l'extrémité ouverte.
-11. Refaire les étape 4, 5, 6, 8 et 9 avec le nouveau charriot en y.
+11. Refaire les étape 4, 5, 6, 8 et 9 avec le nouveau chariot en y.
 12. Fixer les roulements à bille de guidage avec 8 vis m4, 4 pour chaque extrémité.
-13. Glisser le montage dans les rails linéaire.
+13. Glisser le montage dans les rails linéaires.
 
 ## Assemblage de la pince
-Par soucis d'allégier les étapes, toutes les vis à ajouter nécéssite d'ajouter les écrous aussi (sauf ceux qui ont des inserts). 
+Par soucis d'alléger les étapes, toutes les vis à ajouter nécéssitent d'ajouter les écrous aussi (sauf ceux qui ont des inserts). 
 1. Mettre des inserts M3 dans les trous prévus à cet effet sur le boitier boitier du dynamixel, sur l'attache de la vis sans fin.
 2. Faire un plat sur la vis filetée.
 3. Fixer le dynamixel au boitier à l'aide de 4 vis M2.5 x 0.45 x 5 mm.
