@@ -3,8 +3,6 @@ L'assemblage complet est disponible sur le Onshape du projet:   [Onshape](https:
 
 ## Assemblage de la structure de métal
 La base du GROchet est constituée des profilés en U en aluminium, reliés par des profilés à 90°. Les vis utilisées sont des 6/32" de longueur 3/8". Il est important de se fier au Onshape pour le positionnement des vis puisque celui-ci impacte grandement la solidité de la structure, et que l'espace est limité à certains endroits de celle-ci. Il faut aussi faire attention au sens des vis, car la structure ne permet pas de tout mettre les têtes de vis à l'extérieur et les boulons à l'intérieur des profilés.
-
-<img width="574" height="513" alt="image" src="https://github.com/user-attachments/assets/296343c8-0aad-48f4-8d3f-fc0d94644669" />
  
 ## Assemblage du core XY
 ### Étapes préliminaires:
