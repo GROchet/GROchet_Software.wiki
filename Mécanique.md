@@ -11,6 +11,8 @@ La base du GROchet est constituée des profilés en U en aluminium, reliés par 
 -Insérer les inserts pour vis M3 dans le plastique du rail X dans les trous pour fixer la courroie. **INSERER IMAGE ???**
 -Mettre les roulements à billes à l'intérieur des poulies (2 roulements par poulies) 
 
+<img width="2224" height="984" alt="Capture d’écran 2026-04-16 202420" src="https://github.com/user-attachments/assets/d61d3f75-136e-40ae-913b-32122be4338a" />
+
 1. Ensemble le chariot en x comme montré dans le cad.
 2. Insérer les extrusion dans le chariot en y.
 3. Fixer l'extimité de l'extrusion qui n'est pas mobile avec une vis m3 (bien serrer la vise).
@@ -23,9 +25,8 @@ La base du GROchet est constituée des profilés en U en aluminium, reliés par 
 9. Viser dans les boulon des vise m3 (dans les trous ovales), utiliser un petit tournevis pour maintenir en place le boulon.
 10. Ajouter le deuxième chariot en y à l'extrémité ouverte.
 11. Refaire les étape 4, 5, 6, 8 et 9 avec le nouveau charriot en y.
-12. Fixer les ... avec 8 vis m4, 4 pour chaque extrémité.
+12. Fixer les roulements à bille de guidage avec 8 vis m4, 4 pour chaque extrémité.
 13. Glisser le montage dans les rails linéaire.
-
 
 ## Assemblage de la pince
 Par soucis d'allégier les étapes, toutes les vis à ajouter nécéssite d'ajouter les écrous aussi (sauf ceux qui ont des inserts). 
